@@ -83,7 +83,7 @@ export function EngagementSwitches({ proposalId, data, initial, disabled, onLega
 
   const control = (key: "assets" | "tracker", label: string, gate: typeof gates.assets) => (
     <Field label={label} hint={gateExplanation(gate)}>
-      <div role="radiogroup" aria-label={label} className="inline-flex items-center rounded-lg border border-white/10 light:border-black/10 p-0.5">
+      <div role="radiogroup" aria-label={label} className="inline-flex items-center rounded-lg border border-white/10 light:border-ink/10 p-0.5">
         {OPTIONS.map((option) => {
           const active = overrides[key] === option.value;
           return (

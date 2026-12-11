@@ -76,7 +76,7 @@ export function TimelineForm({ data, issues, onChange, requestDelete }: Omit<Sec
                   data-path={`${path}.phaseId`}
                   value={item.phaseId ?? ""}
                   onChange={(e) => set(index, { phaseId: e.target.value })}
-                  className={`${inputClass} border-white/10 light:border-black/10`}
+                  className={`${inputClass} border-white/10 light:border-ink/10`}
                 >
                   <option value="">Not linked</option>
                   {phases.map((p) => (

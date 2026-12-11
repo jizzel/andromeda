@@ -50,7 +50,7 @@ export function ProposalRevenueProjections({
                 {scenarios.map((scenario, index) => (
                   <tr
                     key={index}
-                    className="border-b border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)]"
+                    className="border-b border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)]"
                   >
                     <td className="px-6 py-4">
                       <span className="text-sm font-medium text-[var(--andromeda-text-primary)]">

@@ -58,7 +58,7 @@ export function CapabilityCard({ capability }: CapabilityCardProps) {
       }}
     >
       <div
-        className="bg-[var(--andromeda-primary)] rounded-lg p-6 border border-white/10 light:border-black/10 h-full"
+        className="bg-[var(--andromeda-primary)] rounded-lg p-6 border border-white/10 light:border-ink/10 h-full"
         style={{
           boxShadow: isExpanded ? "var(--shadow-2)" : "var(--shadow-1)",
         }}
@@ -98,7 +98,7 @@ export function CapabilityCard({ capability }: CapabilityCardProps) {
           className="overflow-hidden"
         >
           {isExpanded && (
-            <div className="space-y-4 border-t border-white/10 pt-4">
+            <div className="space-y-4 border-t border-white/10 light:border-ink/10 pt-4">
               {/* Description */}
               <p className="text-sm text-[var(--andromeda-text-primary)] leading-relaxed">
                 {capability.description}

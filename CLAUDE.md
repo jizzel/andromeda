@@ -181,6 +181,8 @@ The client enters the access code **once**: `POST /api/proposal/session` checks 
 
 Theme is controlled via a `dark` or `light` class on `<html>`. A blocking inline script in `app/layout.tsx` reads `localStorage` and applies the class before hydration to avoid FOUC. The Tailwind v4 `@custom-variant dark (&:is(.dark *))` in `globals.css` wires the `dark:` variant to this class (not `prefers-color-scheme`).
 
+The light theme is a warm "paper" palette (`html.light` in `globals.css`: stone backgrounds `#F7F5F1` / `#EFEBE4`, warm charcoal text `#22201C` / `#5F5A52`, bronze accent `#806A4F` at 4.7:1 on the ivory), with the shadcn tokens set to match. For light-mode tints use the `ink` color (`light:border-ink/10`, `light:bg-ink/5`), not `black`, so borders and hovers stay in the palette. Don't hardcode light colors in components (the hero canvas uses `var(--andromeda-primary)`). Print keeps its own white palette under `@media print`. The light shadcn overrides sit in an unlayered `html.light` block next to the `:root` defaults, not in `@layer base`: unlayered declarations beat layered ones regardless of specificity, so a layered override silently does nothing. Text over the proposal cover photo uses `--andromeda-on-photo` (pale cream in every theme), not the bronze accent.
+
 For theme-aware images (e.g. project logos with different dark/light SVG variants), use the CSS-only `dark:block`/`dark:hidden` toggle pattern in `components/projects/ProjectLogo.tsx` — both variants stay in the DOM, no state/JS toggling.
 
 ### MDX rendering (`components/mdx/MDXComponents.tsx`, `mdx-components.tsx`)

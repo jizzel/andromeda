@@ -18,7 +18,7 @@ export function DiffView({ before, after, empty, context = 2, className = "max-h
   }, [lines, context]);
   const unchanged = lines.every((l) => l.type === "same");
   return (
-    <pre className={`${className} overflow-auto text-xs font-mono p-3 rounded bg-black/30 light:bg-black/5`}>
+    <pre className={`${className} overflow-auto text-xs font-mono p-3 rounded bg-black/30 light:bg-ink/5`}>
       {unchanged ? (
         <span className="text-[var(--andromeda-text-secondary)]">{empty}</span>
       ) : (

@@ -100,7 +100,7 @@ export function DuplicateButton({ proposalId, existingIds }: DuplicateButtonProp
             aria-invalid={showProblem || !!serverError}
             aria-describedby={`dup-${proposalId}-hint`}
             className={`w-full px-3 py-2 rounded-lg font-mono text-sm bg-[var(--andromeda-primary)] border focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 ${
-              showProblem || serverError ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-black/10"
+              showProblem || serverError ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-ink/10"
             }`}
           />
           <p

@@ -539,7 +539,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
   return (
     <div className="min-h-screen flex flex-col">
       {/* Header */}
-      <header className="sticky top-0 z-20 flex items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3 border-b border-white/10 light:border-black/10 bg-[var(--andromeda-primary)]/95 backdrop-blur">
+      <header className="sticky top-0 z-20 flex items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3 border-b border-white/10 light:border-ink/10 bg-[var(--andromeda-primary)]/95 backdrop-blur">
         <Link
           href="/admin"
           onClick={confirmLeave}
@@ -756,7 +756,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
       )}
 
       {/* Phones and tablets: one panel at a time */}
-      <div role="tablist" aria-label="Editor panels" className="lg:hidden flex gap-1 mx-4 sm:mx-6 mt-4 p-1 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10">
+      <div role="tablist" aria-label="Editor panels" className="lg:hidden flex gap-1 mx-4 sm:mx-6 mt-4 p-1 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10">
         {EDITOR_TABS.map(({ id, label }) => (
           <button
             key={id}
@@ -792,7 +792,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
             id="editor-panel-settings"
             role="tabpanel"
             aria-labelledby="editor-tab-settings"
-            className={`${tab === "settings" ? "" : "max-lg:hidden"} grid grid-cols-1 md:grid-cols-2 gap-4 p-4 rounded-xl border border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)]`}
+            className={`${tab === "settings" ? "" : "max-lg:hidden"} grid grid-cols-1 md:grid-cols-2 gap-4 p-4 rounded-xl border border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)]`}
           >
             <Field label="Visible to client">
               <Toggle checked={settings.isActive} onChange={(v) => setSettings({ ...settings, isActive: v })} on="Active" off="Draft (hidden)" />
@@ -803,14 +803,14 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
                   type="date"
                   value={settings.expiryDate}
                   onChange={(e) => setSettings({ ...settings, expiryDate: e.target.value })}
-                  className="px-2 py-1.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10 text-sm"
+                  className="px-2 py-1.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 text-sm"
                 />
                 {[7, 30].map((days) => (
                   <button
                     key={days}
                     type="button"
                     onClick={() => setSettings({ ...settings, expiryDate: extendExpiry(settings.expiryDate, days) })}
-                    className="px-2 py-1 rounded text-xs border border-white/10 light:border-black/10 hover:border-[var(--andromeda-accent-beige)]/50"
+                    className="px-2 py-1 rounded text-xs border border-white/10 light:border-ink/10 hover:border-[var(--andromeda-accent-beige)]/50"
                   >
                     +{days}d
                   </button>
@@ -822,7 +822,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
                 <input
                   value={settings.accessCode}
                   onChange={(e) => setSettings({ ...settings, accessCode: e.target.value })}
-                  className="w-36 px-2 py-1.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10 text-sm font-mono"
+                  className="w-36 px-2 py-1.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 text-sm font-mono"
                 />
                 <IconButton title="Copy code" onClick={() => copy(settings.accessCode, "code")} done={copied === "code"} />
                 <button
@@ -856,7 +856,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
                     d.client = c;
                   })
                 }
-                className="w-full px-2 py-1.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10 text-sm disabled:opacity-50"
+                className="w-full px-2 py-1.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 text-sm disabled:opacity-50"
               />
             </Field>
             {/* Saved immediately to the EngagementState tab, not the JSON draft. */}
@@ -892,7 +892,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
                   <Wand2 className="w-3.5 h-3.5" /> Format
                 </button>
               )}
-              <div role="radiogroup" aria-label="Content view" className="flex gap-1 p-0.5 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10">
+              <div role="radiogroup" aria-label="Content view" className="flex gap-1 p-0.5 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10">
                 {(["form", "json"] as const).map((view) => (
                   <button
                     key={view}
@@ -914,7 +914,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
           </div>
           {contentView === "form" &&
             (canEditData ? (
-              <div className="p-4 rounded-xl border border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)]">
+              <div className="p-4 rounded-xl border border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)]">
                 <FormErrorBoundary resetKey={text} onShowJson={() => switchContentView("json")}>
                   <SectionForms
                     data={parsed.data as Record<string, unknown>}
@@ -935,7 +935,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
               </div>
             ))}
           {/* Hidden, not unmounted, in Form view: keeps CodeMirror's undo history and cursor. */}
-          <div className={`${contentView === "json" ? "" : "hidden"} rounded-xl overflow-hidden border border-white/10 light:border-black/10 text-[13px]`}>
+          <div className={`${contentView === "json" ? "" : "hidden"} rounded-xl overflow-hidden border border-white/10 light:border-ink/10 text-[13px]`}>
             <CodeMirror
               ref={editorRef}
               value={text}
@@ -977,7 +977,7 @@ export function ProposalEditor({ proposalId, initial, acceptance, changeRequestS
               ))}
             </div>
           </div>
-          <div className="flex-1 flex justify-center rounded-xl border border-white/10 light:border-black/10 bg-black/20 overflow-hidden min-h-[70vh]">
+          <div className="flex-1 flex justify-center rounded-xl border border-white/10 light:border-ink/10 bg-black/20 overflow-hidden min-h-[70vh]">
             <iframe
               ref={iframeRef}
               src={`/admin/proposals/${encodeURIComponent(proposalId)}/preview`}
@@ -1054,7 +1054,7 @@ function IssuesList({
     <ul className="space-y-1 text-sm max-h-56 overflow-y-auto">
       {[...errors.map((i) => ({ ...i, error: true })), ...warnings.map((i) => ({ ...i, error: false }))].map((issue, index) => (
         <li key={`${issue.path}-${index}`}>
-          <button type="button" onClick={() => onJump(issue.path)} className="w-full text-left flex items-start gap-2 px-2 py-1 rounded hover:bg-white/5 light:hover:bg-black/5">
+          <button type="button" onClick={() => onJump(issue.path)} className="w-full text-left flex items-start gap-2 px-2 py-1 rounded hover:bg-white/5 light:hover:bg-ink/5">
             {issue.error ? (
               <XCircle className="w-4 h-4 mt-0.5 shrink-0 text-[var(--andromeda-error)]" />
             ) : (
@@ -1104,7 +1104,7 @@ function ConflictPanel({
       <div className="flex flex-wrap gap-3 text-sm">
         {current && (
           <>
-            <button type="button" onClick={() => onLoad(current)} className="px-3 py-1.5 rounded border border-white/15 light:border-black/15 hover:border-[var(--andromeda-accent-beige)]/50">
+            <button type="button" onClick={() => onLoad(current)} className="px-3 py-1.5 rounded border border-white/15 light:border-ink/15 hover:border-[var(--andromeda-accent-beige)]/50">
               Discard mine, load sheet version
             </button>
             <button type="button" onClick={() => onOverwrite(current.rowHash)} className="px-3 py-1.5 rounded bg-amber-500/20 hover:bg-amber-500/30 font-semibold">

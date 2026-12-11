@@ -86,7 +86,7 @@ export function ProposalPaymentPlans({ plans, clarification, selectedId: liveSel
                       ? "bg-gradient-to-br from-[var(--andromeda-accent-beige)]/15 to-transparent border-2 border-[var(--andromeda-accent-beige)]"
                       : isHighlighted && !interactive
                         ? "bg-gradient-to-br from-[var(--andromeda-accent-beige)]/15 to-transparent border-2 border-[var(--andromeda-accent-beige)]/40"
-                        : "bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10"
+                        : "bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10"
                   } ${dimmed ? "opacity-40" : ""}`}
                 >
                   {/* Selected indicator */}
@@ -112,7 +112,7 @@ export function ProposalPaymentPlans({ plans, clarification, selectedId: liveSel
                       className={
                         isSelected || (isHighlighted && !interactive)
                           ? "bg-[var(--andromeda-accent-beige)] text-[var(--andromeda-primary)]"
-                          : "bg-[var(--andromeda-primary)] text-[var(--andromeda-text-secondary)] border border-white/20"
+                          : "bg-[var(--andromeda-primary)] text-[var(--andromeda-text-secondary)] border border-white/20 light:border-ink/20"
                       }
                     >
                       <BadgeIcon size={12} className="mr-1" />
@@ -146,7 +146,7 @@ export function ProposalPaymentPlans({ plans, clarification, selectedId: liveSel
                       {plan.structure.map((item, i) => (
                         <div
                           key={i}
-                          className="flex justify-between items-center text-sm py-2 border-b border-white/5 light:border-black/5 last:border-0"
+                          className="flex justify-between items-center text-sm py-2 border-b border-white/5 light:border-ink/5 last:border-0"
                         >
                           <span className="text-[var(--andromeda-text-secondary)]">
                             {item.milestone} {item.percentage && `- ${item.percentage}`}
@@ -175,7 +175,7 @@ export function ProposalPaymentPlans({ plans, clarification, selectedId: liveSel
                   </div>
 
                   {/* Best For */}
-                  <div className="pt-4 border-t border-white/10 light:border-black/10">
+                  <div className="pt-4 border-t border-white/10 light:border-ink/10">
                     <p className="text-xs text-[var(--andromeda-text-secondary)]">
                       <span className="font-semibold text-[var(--andromeda-text-primary)]">Best for:</span>{" "}
                       {plan.bestFor}
@@ -190,7 +190,7 @@ export function ProposalPaymentPlans({ plans, clarification, selectedId: liveSel
         {/* Important Note */}
         {clarification && (
           <ScrollReveal delay={0.4}>
-            <div className="mt-12 p-6 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10">
+            <div className="mt-12 p-6 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10">
               <h4 className="text-sm font-semibold text-[var(--andromeda-text-primary)] mb-2">
                 Important Clarification
               </h4>

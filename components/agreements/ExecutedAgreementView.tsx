@@ -57,7 +57,7 @@ export function ExecutedAgreementView({ proposalId, agreementHash, signedAt, chi
             {error}
           </p>
         )}
-        <section aria-label="Signed agreement" className="p-5 sm:p-8 rounded-xl border border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)]">
+        <section aria-label="Signed agreement" className="p-5 sm:p-8 rounded-xl border border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)]">
           {children}
         </section>
       </div>

@@ -173,7 +173,7 @@ function MilestonesField({
         aria-invalid={!!error}
         title={error}
         onChange={(e) => set(index, key === "milestone" ? { milestone: e.target.value } : { [key]: blankToNull(e.target.value) })}
-        className={`${inputClass} ${error ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-black/10"}`}
+        className={`${inputClass} ${error ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-ink/10"}`}
       />
     );
   };

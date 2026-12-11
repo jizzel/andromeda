@@ -37,7 +37,7 @@ export default function ConnectPage() {
     <main className="min-h-screen flex flex-col justify-center px-6 py-12">
       <div className="w-full max-w-xs mx-auto">
         {/* Card Container */}
-        <div className="relative rounded-2xl bg-gradient-to-b from-[var(--andromeda-secondary)] to-[var(--andromeda-primary)] p-6 border border-white/5 light:border-black/5 shadow-2xl shadow-black/20">
+        <div className="relative rounded-2xl bg-gradient-to-b from-[var(--andromeda-secondary)] to-[var(--andromeda-primary)] p-6 border border-white/5 light:border-ink/5 shadow-2xl shadow-black/20">
           {/* Subtle glow effect */}
           <div className="absolute -inset-px rounded-2xl bg-gradient-to-b from-[var(--andromeda-accent-beige)]/10 to-transparent opacity-50 pointer-events-none" />
 
@@ -81,7 +81,7 @@ export default function ConnectPage() {
             {/* Schedule Call */}
             <button
               onClick={handleScheduleCall}
-              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-black/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-black/10 hover:bg-white/10 light:hover:bg-black/10 transition-colors"
+              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-ink/10 hover:bg-white/10 light:hover:bg-ink/10 transition-colors"
             >
               <Calendar size={16} strokeWidth={2} />
               <span>Schedule Call</span>
@@ -91,7 +91,7 @@ export default function ConnectPage() {
             <a
               href={`mailto:${profile.email}`}
               onClick={() => trackCTAClicked({ type: "email", location: "connect_page" })}
-              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-black/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-black/10 hover:bg-white/10 light:hover:bg-black/10 transition-colors"
+              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-ink/10 hover:bg-white/10 light:hover:bg-ink/10 transition-colors"
             >
               <Mail size={16} strokeWidth={2} />
               <span>Email</span>
@@ -103,7 +103,7 @@ export default function ConnectPage() {
               onClick={() => trackCTAClicked({ type: "whatsapp", location: "connect_page" })}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-black/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-black/10 hover:bg-white/10 light:hover:bg-black/10 transition-colors"
+              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-ink/10 hover:bg-white/10 light:hover:bg-ink/10 transition-colors"
             >
               <MessageCircle size={16} strokeWidth={2} />
               <span>WhatsApp</span>
@@ -112,7 +112,7 @@ export default function ConnectPage() {
             {/* Save Contact */}
             <button
               onClick={handleSaveContact}
-              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-black/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-black/10 hover:bg-white/10 light:hover:bg-black/10 transition-colors"
+              className="flex items-center justify-center gap-2.5 w-full py-3 px-4 bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-primary)] text-sm font-medium rounded-lg border border-white/10 light:border-ink/10 hover:bg-white/10 light:hover:bg-ink/10 transition-colors"
             >
               <Download size={16} strokeWidth={2} />
               <span>Save Contact</span>
@@ -120,7 +120,7 @@ export default function ConnectPage() {
           </section>
 
           {/* Divider */}
-          <div className="relative h-px bg-gradient-to-r from-transparent via-white/10 light:via-black/10 to-transparent mb-1" />
+          <div className="relative h-px bg-gradient-to-r from-transparent via-white/10 light:via-ink/10 to-transparent mb-1" />
 
           {/* Secondary Actions */}
           <section className="relative flex items-center justify-center gap-4">

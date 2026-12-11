@@ -22,7 +22,7 @@ interface ClientSigningFormProps {
 }
 
 const fieldClass =
-  "w-full px-3 py-2.5 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent";
+  "w-full px-3 py-2.5 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent";
 const labelClass = "block text-sm font-medium text-[var(--andromeda-text-primary)] mb-1.5";
 
 /** `**bold**` → <strong>; everything else is text. */
@@ -234,7 +234,7 @@ export function ClientSigningForm({ proposalId, agreementHash, clientName, decla
           </div>
         )}
 
-        <div className="p-4 rounded-lg border border-white/10 light:border-black/10 bg-[var(--andromeda-primary)]">
+        <div className="p-4 rounded-lg border border-white/10 light:border-ink/10 bg-[var(--andromeda-primary)]">
           <Declaration text={declaration} />
           <label className="mt-4 flex items-start gap-3 text-sm text-[var(--andromeda-text-primary)]">
             <input type="checkbox" checked={agreed} onChange={(e) => setAgreed(e.target.checked)} className="mt-0.5 w-4 h-4 accent-[var(--andromeda-accent-beige)]" />
@@ -275,7 +275,7 @@ export function ClientSigningForm({ proposalId, agreementHash, clientName, decla
         </p>
       </form>
 
-      <div className="mt-6 pt-5 border-t border-white/10 light:border-black/10">
+      <div className="mt-6 pt-5 border-t border-white/10 light:border-ink/10">
         {changes === "sent" ? (
           <p role="status" className="text-sm text-[var(--andromeda-text-secondary)] flex items-start gap-2">
             <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 flex-shrink-0" />

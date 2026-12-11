@@ -52,7 +52,7 @@ export function ClientHubHeader() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 light:border-black/10 bg-[var(--andromeda-primary)]/90 backdrop-blur print:hidden">
+    <header className="sticky top-0 z-40 border-b border-white/10 light:border-ink/10 bg-[var(--andromeda-primary)]/90 backdrop-blur print:hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between gap-3 pt-3">
           <HubBrand />

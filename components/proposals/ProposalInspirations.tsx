@@ -56,7 +56,7 @@ export function ProposalInspirations({
                 rel="noopener noreferrer"
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.2 }}
-                className="print-avoid-break group block rounded-xl overflow-hidden bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10"
+                className="print-avoid-break group block rounded-xl overflow-hidden bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10"
               >
                 {/* Image Preview */}
                 <div className="relative h-48 overflow-hidden">

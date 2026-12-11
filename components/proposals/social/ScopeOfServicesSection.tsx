@@ -52,7 +52,7 @@ export function ScopeOfServicesSection({ areas }: ScopeOfServicesSectionProps) {
                 <motion.div
                   whileHover={{ y: -4 }}
                   transition={{ duration: 0.2 }}
-                  className="h-full p-6 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10"
+                  className="h-full p-6 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10"
                 >
                   <div className="flex items-center gap-3 mb-4">
                     <div className="flex-shrink-0 p-2.5 rounded-lg bg-[var(--andromeda-accent-beige)]/10">

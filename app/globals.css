@@ -3,10 +3,13 @@
 
 @custom-variant dark (&:is(.dark *));
 /* `light:` utilities are used across the proposal components; without this
-   variant Tailwind silently drops them (e.g. `light:border-black/10`). */
+   variant Tailwind silently drops them (e.g. `light:border-ink/10`). */
 @custom-variant light (&:is(.light *));
 
 @theme inline {
+  /* Warm charcoal for light-theme tints (`light:border-ink/10`): matches
+     --andromeda-text-primary so borders and hovers sit in the same warm palette. */
+  --color-ink: #22201C;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-inter);
@@ -117,6 +120,27 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
+/* Light theme shadcn tokens (body background, ui components) on the warm
+   palette. Deliberately outside @layer base: the defaults on :root above are
+   unlayered, and unlayered declarations beat layered ones whatever the
+   selector, so an override inside the layer would never apply. */
+html.light {
+  --background: #F7F5F1;
+  --foreground: #22201C;
+  --card: #FBFAF7;
+  --card-foreground: #22201C;
+  --popover: #FBFAF7;
+  --popover-foreground: #22201C;
+  --secondary: #EFEBE4;
+  --secondary-foreground: #22201C;
+  --muted: #EFEBE4;
+  --muted-foreground: #5F5A52;
+  --accent: #EFEBE4;
+  --accent-foreground: #22201C;
+  --border: #E4DED4;
+  --input: #E4DED4;
+}
+
 @layer base {
   :root {
     /* Andromeda Custom Design Tokens - Dark Theme (Default) */
@@ -128,6 +152,10 @@
     --andromeda-text-secondary: #A0A0A0;
     --andromeda-error: #FF4C4C;
     --andromeda-success: #4CAF50;
+
+    /* Accent for text on photographs (the proposal cover): pale cream in
+       every theme and in print, since the image is darkened either way. */
+    --andromeda-on-photo: #F5EBDD;
 
     /* Maintain legacy variable names for backward compatibility */
     --andromeda-primary-dark: #0F111A;
@@ -157,20 +185,24 @@
   }
 
   /* Light Theme Variables */
+  /* Warm "paper" palette: off-white stone backgrounds and warm charcoal text
+     that belong with the beige-brown accent, instead of near-black on
+     near-white (which read as harsh). Text contrast stays well above WCAG AA:
+     text-primary ~15:1, text-secondary ~6:1 on both backgrounds. */
   html.light {
-    --andromeda-primary: #FAFAFA;
-    --andromeda-secondary: #F0F0F0;
-    --andromeda-accent-beige: #8B7355;
+    --andromeda-primary: #F7F5F1;
+    --andromeda-secondary: #EFEBE4;
+    --andromeda-accent-beige: #806A4F;
     --andromeda-highlight: #2E6BA8;
-    --andromeda-text-primary: #1A1A1A;
-    --andromeda-text-secondary: #666666;
+    --andromeda-text-primary: #22201C;
+    --andromeda-text-secondary: #5F5A52;
     --andromeda-error: #D32F2F;
     --andromeda-success: #388E3C;
 
-    /* Light theme shadows */
-    --shadow-1: 0 4px 12px rgba(0, 0, 0, 0.08);
-    --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.12);
-    --shadow-3: 0 12px 36px rgba(0, 0, 0, 0.15);
+    /* Light theme shadows, tinted warm */
+    --shadow-1: 0 4px 12px rgba(60, 45, 25, 0.06);
+    --shadow-2: 0 8px 24px rgba(60, 45, 25, 0.09);
+    --shadow-3: 0 12px 36px rgba(60, 45, 25, 0.12);
   }
 
   * {
@@ -435,6 +467,8 @@
     --andromeda-text-secondary: #555555;
     --andromeda-error: #D32F2F;
     --andromeda-success: #388E3C;
+    --background: #FFFFFF;
+    --foreground: #1A1A1A;
   }
 
   html {

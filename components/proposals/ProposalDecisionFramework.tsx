@@ -33,7 +33,7 @@ export function ProposalDecisionFramework({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           {/* Option 1 Criteria */}
           <ScrollReveal delay={0.1}>
-            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10">
+            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10">
               <h3 className="text-lg font-bold text-[var(--andromeda-text-primary)] mb-4">
                 Choose {option1Criteria.optionName} If:
               </h3>
@@ -52,7 +52,7 @@ export function ProposalDecisionFramework({
 
           {/* Option 2 Criteria */}
           <ScrollReveal delay={0.2}>
-            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10">
+            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10">
               <h3 className="text-lg font-bold text-[var(--andromeda-text-primary)] mb-4">
                 Choose {option2Criteria.optionName} If:
               </h3>

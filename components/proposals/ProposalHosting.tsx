@@ -42,7 +42,7 @@ export function ProposalHosting({ hosting }: ProposalHostingProps) {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           {/* Cost Column */}
           <ScrollReveal delay={0.2} className="md:col-span-1">
-            <div className="p-8 rounded-xl bg-[var(--andromeda-primary)] border border-white/10 h-full">
+            <div className="p-8 rounded-xl bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 h-full">
               <h3 className="text-sm font-semibold text-[var(--andromeda-text-secondary)] uppercase tracking-wider mb-6">
                 Investment
               </h3>
@@ -72,7 +72,7 @@ export function ProposalHosting({ hosting }: ProposalHostingProps) {
               )}
 
               {hosting.note && (
-                <div className="mt-8 pt-6 border-t border-white/10 flex gap-2">
+                <div className="mt-8 pt-6 border-t border-white/10 light:border-ink/10 flex gap-2">
                   <Info className="w-4 h-4 text-[var(--andromeda-accent-beige)] flex-shrink-0 mt-0.5" />
                   <p className="text-xs text-[var(--andromeda-text-secondary)] italic">
                     {hosting.note}
@@ -84,7 +84,7 @@ export function ProposalHosting({ hosting }: ProposalHostingProps) {
 
           {/* Inclusions Column */}
           <ScrollReveal delay={0.4} className="md:col-span-2">
-            <div className="p-8 rounded-xl bg-[var(--andromeda-primary)] border border-white/10 h-full">
+            <div className="p-8 rounded-xl bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 h-full">
               <h3 className="text-sm font-semibold text-[var(--andromeda-text-secondary)] uppercase tracking-wider mb-6">
                 What&apos;s Included
               </h3>

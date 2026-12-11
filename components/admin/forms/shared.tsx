@@ -75,7 +75,7 @@ export function Section({
       <button
         type="button"
         onClick={onAdd}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs border border-dashed border-white/20 light:border-black/20 hover:border-[var(--andromeda-accent-beige)]/60 hover:text-[var(--andromeda-accent-beige)]"
+        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs border border-dashed border-white/20 light:border-ink/20 hover:border-[var(--andromeda-accent-beige)]/60 hover:text-[var(--andromeda-accent-beige)]"
       >
         <Plus className="w-3.5 h-3.5" /> {addLabel}
       </button>

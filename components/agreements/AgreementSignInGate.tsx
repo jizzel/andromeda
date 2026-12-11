@@ -122,7 +122,7 @@ export function AgreementSignInGate({ proposalId, documentTitle = "Service Agree
                 value={code}
                 onChange={(e) => setCode(e.target.value.replace(/[^\d ]/g, ""))}
                 placeholder="000000"
-                className="w-full px-4 py-3 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent text-center text-lg tracking-widest"
+                className="w-full px-4 py-3 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent text-center text-lg tracking-widest"
                 autoFocus
                 disabled={busy}
               />

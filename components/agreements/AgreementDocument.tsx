@@ -39,8 +39,8 @@ const markdown = {
       <table className="w-full border-collapse text-left text-[13px]" {...props} />
     </div>
   ),
-  th: (props: ComponentPropsWithoutRef<"th">) => <th className="border-b border-white/15 light:border-black/15 px-2 py-1 font-semibold empty:hidden" {...props} />,
-  td: (props: ComponentPropsWithoutRef<"td">) => <td className="border-b border-white/10 light:border-black/10 px-2 py-1.5 align-top first:w-[34%]" {...props} />,
+  th: (props: ComponentPropsWithoutRef<"th">) => <th className="border-b border-white/15 light:border-ink/15 px-2 py-1 font-semibold empty:hidden" {...props} />,
+  td: (props: ComponentPropsWithoutRef<"td">) => <td className="border-b border-white/10 light:border-ink/10 px-2 py-1.5 align-top first:w-[34%]" {...props} />,
 };
 
 /**
@@ -154,7 +154,7 @@ export async function AgreementDocument({ record, template, proposal, acceptance
       </section>
 
       <section className="mt-10 grid gap-4 sm:grid-cols-2">
-        <div className="p-4 rounded-lg border border-white/10 light:border-black/10">
+        <div className="p-4 rounded-lg border border-white/10 light:border-ink/10">
           <p className="text-xs font-semibold uppercase tracking-wider text-[var(--andromeda-text-secondary)]">{template.parties.provider}: signed and offered</p>
           <p className="mt-2 text-[var(--andromeda-text-primary)]">{record.provider.name}</p>
           <p>
@@ -174,7 +174,7 @@ export async function AgreementDocument({ record, template, proposal, acceptance
           )}
           <p className="mt-2">Offer open until {formatDay(record.offerValidUntil)}.</p>
         </div>
-        <div className="p-4 rounded-lg border border-white/10 light:border-black/10">
+        <div className="p-4 rounded-lg border border-white/10 light:border-ink/10">
           <p className="text-xs font-semibold uppercase tracking-wider text-[var(--andromeda-text-secondary)]">{template.parties.client}: accept and sign</p>
           <p className="mt-2 text-[var(--andromeda-text-primary)]">{proposal.client.name}</p>
           {client ? (
@@ -199,7 +199,7 @@ export async function AgreementDocument({ record, template, proposal, acceptance
         </div>
       </section>
 
-      <footer className="mt-8 pt-4 border-t border-white/10 light:border-black/10 text-xs font-mono break-all space-y-0.5">
+      <footer className="mt-8 pt-4 border-t border-white/10 light:border-ink/10 text-xs font-mono break-all space-y-0.5">
         <p>Agreement {record.agreementHash}</p>
         <p>
           Terms {template.id}@{template.version} · {record.templateHash}

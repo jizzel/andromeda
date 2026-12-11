@@ -73,7 +73,7 @@ export function ScreenshotGallery({ screenshots, projectSlug }: ScreenshotGaller
           <motion.button
             key={index}
             onClick={() => openLightbox(index)}
-            className="relative aspect-video rounded-lg overflow-hidden bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10 cursor-pointer group"
+            className="relative aspect-video rounded-lg overflow-hidden bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 cursor-pointer group"
             whileHover={{ scale: 1.02 }}
             transition={{ duration: 0.2 }}
           >

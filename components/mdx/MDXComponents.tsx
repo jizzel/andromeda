@@ -62,7 +62,7 @@ export const mdxComponents: MDXComponents = {
     <li className="mdx-text text-base leading-relaxed">{children}</li>
   ),
   pre: ({ children }) => (
-    <pre className="bg-[var(--andromeda-secondary)] rounded-lg p-4 mb-6 overflow-x-auto border border-white/10 light:border-black/10">
+    <pre className="bg-[var(--andromeda-secondary)] rounded-lg p-4 mb-6 overflow-x-auto border border-white/10 light:border-ink/10">
       {children}
     </pre>
   ),
@@ -87,11 +87,11 @@ export const mdxComponents: MDXComponents = {
     </blockquote>
   ),
   hr: () => (
-    <hr className="border-t border-white/10 light:border-black/10 my-8" />
+    <hr className="border-t border-white/10 light:border-ink/10 my-8" />
   ),
   table: ({ children }) => (
     <div className="overflow-x-auto mb-6">
-      <table className="min-w-full divide-y divide-white/10 light:divide-black/10">
+      <table className="min-w-full divide-y divide-white/10 light:divide-ink/10">
         {children}
       </table>
     </div>
@@ -100,7 +100,7 @@ export const mdxComponents: MDXComponents = {
     <thead className="bg-[var(--andromeda-secondary)]">{children}</thead>
   ),
   tbody: ({ children }) => (
-    <tbody className="divide-y divide-white/10 light:divide-black/10">
+    <tbody className="divide-y divide-white/10 light:divide-ink/10">
       {children}
     </tbody>
   ),

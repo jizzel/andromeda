@@ -13,7 +13,7 @@ export function ProjectExpansion({ project }: ProjectExpansionProps) {
   const projectDetail = projectsDetail.find((p) => p.id === project.id);
 
   return (
-    <div className="mt-6 space-y-6 border-t border-white/10 pt-6">
+    <div className="mt-6 space-y-6 border-t border-white/10 light:border-ink/10 pt-6">
       {/* Context */}
       <div>
         <h4 className="text-xs uppercase tracking-wide text-[var(--andromeda-text-secondary)] mb-2">
@@ -66,7 +66,7 @@ export function ProjectExpansion({ project }: ProjectExpansionProps) {
 
       {/* View Full Case Study Link */}
       {projectDetail && (
-        <div className="pt-4 border-t border-white/10">
+        <div className="pt-4 border-t border-white/10 light:border-ink/10">
           <Link
             href={`/projects/${projectDetail.slug}`}
             className="inline-flex items-center gap-2 text-[var(--andromeda-highlight)] hover:text-[var(--andromeda-highlight)]/80 transition-colors font-medium"
