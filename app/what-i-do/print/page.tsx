@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-/** The one-page statement that /api/capabilities/pdf prints (no site chrome: see ClientLayout). */
+/** The one-page statement that /api/what-i-do/pdf prints (no site chrome: see ClientLayout). */
 export default function CapabilitiesPrintPage() {
   return (
     <main className="bg-[var(--andromeda-primary)] p-6 print:p-0">

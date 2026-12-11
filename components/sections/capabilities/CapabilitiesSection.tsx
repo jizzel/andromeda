@@ -21,7 +21,7 @@ export function CapabilitiesSection() {
             id="capabilities-heading"
             className="text-4xl md:text-5xl font-bold mb-4 text-[var(--andromeda-text-primary)]"
           >
-            Capabilities
+            What I Do
           </h2>
           <p className="text-lg text-[var(--andromeda-text-secondary)] mb-16">
             I build systems for real operational environments. I value clarity,
@@ -46,7 +46,7 @@ export function CapabilitiesSection() {
         <ScrollReveal delay={0.2}>
           <div className="flex justify-center mt-12">
             <Link
-              href="/capabilities"
+              href="/what-i-do"
               onClick={() => trackCTAClicked({ type: "capabilities", location: "home_capabilities" })}
               className="inline-flex items-center gap-2 px-6 py-3 text-base font-medium text-[var(--andromeda-text-primary)] border border-[var(--andromeda-text-secondary)]/30 rounded hover:bg-[var(--andromeda-primary)] hover:border-[var(--andromeda-accent-beige)]/50 transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]"
             >

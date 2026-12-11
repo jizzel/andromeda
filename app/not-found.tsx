@@ -65,10 +65,10 @@ export default function NotFound() {
               </Link>
               <span className="text-[var(--andromeda-text-secondary)]">·</span>
               <Link
-                href="/#capabilities"
+                href="/what-i-do"
                 className="text-[var(--andromeda-highlight)] hover:underline transition-colors"
               >
-                Capabilities
+                What I Do
               </Link>
               <span className="text-[var(--andromeda-text-secondary)]">·</span>
               <Link

@@ -35,7 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     },
     {
-      url: `${profile.siteUrl}/capabilities`,
+      url: `${profile.siteUrl}/what-i-do`,
       lastModified: new Date(CAPABILITIES_LAST_MODIFIED),
       changeFrequency: "monthly",
       priority: 0.9,

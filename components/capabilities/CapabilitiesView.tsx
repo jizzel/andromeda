@@ -24,7 +24,7 @@ import { CAPABILITY_ICONS } from "./icons";
 import { cardClass, pillClass, secondaryButtonClass } from "./styles";
 
 /**
- * "What I Do" (/capabilities): advising and design, the software Joseph
+ * "What I Do" (/what-i-do): advising and design, the software Joseph
  * builds ("What I Build"), and putting it to work, each with evidence from
  * real projects, plus how to engage him. Made to be shared as a link;
  * content lives in `constants/capability-catalogue.ts`.
@@ -36,12 +36,12 @@ export function CapabilitiesView() {
     <main className="relative w-full min-h-screen bg-[var(--andromeda-primary)] pt-24 pb-24 px-6">
       <CapabilitiesViewTracker />
       <div className="max-w-6xl mx-auto">
-        <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Capabilities" }]} />
+        <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "What I Do" }]} />
 
         {/* Header */}
         <ScrollReveal>
           <header className="max-w-3xl mb-12">
-            <p className="text-xs font-semibold uppercase tracking-widest text-[var(--andromeda-accent-beige)] mb-3">Capabilities</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-[var(--andromeda-accent-beige)] mb-3">How I can help</p>
             <h1 className="text-4xl md:text-5xl font-bold text-[var(--andromeda-text-primary)] mb-5">What I Do</h1>
             <p className="text-lg text-[var(--andromeda-text-secondary)] leading-relaxed">{CAPABILITIES_INTRO}</p>
             <p className="mt-4 flex items-start gap-2 text-sm text-[var(--andromeda-text-secondary)]">

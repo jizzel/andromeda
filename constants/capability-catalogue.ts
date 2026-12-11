@@ -1,5 +1,5 @@
 /**
- * The full catalogue of what Joseph does, shown at /capabilities (a page to
+ * The full catalogue of what Joseph does, shown at /what-i-do (a page to
  * share when someone asks what kinds of projects he can take on): advising
  * and design, the software he builds, and putting it to work (adoption,
  * training, leadership). The home page's short Capabilities section
@@ -314,4 +314,4 @@ export const STATEMENT_TITLE = "Software Engineering & Solutions Capabilities St
 
 /** A ready-to-forward introduction for people referring Joseph (copied from the page). */
 export const REFERRAL_INTRO =
-  `${profile.name} is a software engineer who helps organisations work out what software they need, builds it, and puts it to work: advising on technology choices, designing and delivering systems (including AI-powered tools), leading technical work and training the people who use it. He can be engaged for advice alone, deliver a complete system end to end, build a specific module, or join or lead an existing team. His capabilities and past work: ${profile.siteUrl}/capabilities`;
+  `${profile.name} is a software engineer who helps organisations work out what software they need, builds it, and puts it to work: advising on technology choices, designing and delivering systems (including AI-powered tools), leading technical work and training the people who use it. He can be engaged for advice alone, deliver a complete system end to end, build a specific module, or join or lead an existing team. What he does and past work: ${profile.siteUrl}/what-i-do`;

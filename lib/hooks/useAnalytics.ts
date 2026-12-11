@@ -180,9 +180,9 @@ export const useAnalytics = () => {
   const trackProposalResponseReopened = (data: ProposalVersionEvent) => emit("proposal_response_reopened", data);
   const trackProposalTrackerPhaseViewed = (data: ProposalTrackerPhaseViewedEvent) => emit("proposal_tracker_phase_viewed", data);
   const trackBriefAccessed = (data: BriefAccessedEvent) => emit("brief_accessed", data);
-  // The shareable /capabilities page ("What I Build").
+  // The shareable /what-i-do page ("What I Build").
   const trackCapabilitiesViewed = (data: { referrer_host: string }) => emit("capabilities_viewed", data);
-  // A "Built" proof link on /capabilities (the case study then counts its own view).
+  // A "Built" proof link on /what-i-do (the case study then counts its own view).
   const trackCapabilityProofClicked = (data: { capability_id: string; project_slug: string }) => emit("capability_proof_clicked", data);
   const trackCapabilitiesIntroCopied = () => emit("capabilities_intro_copied", {});
   /** "Review and sign agreement" / "View signed agreement" clicked on the proposal page. */
