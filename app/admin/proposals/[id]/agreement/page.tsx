@@ -119,7 +119,7 @@ export default async function AdminAgreementPage({ params }: { params: Promise<{
             clientEmail={data.client?.email?.trim() || null}
             clientSigningOff={clientSigningAllowed(template) ? null : CLIENT_SIGNING_OFF_REASON}
           />
-          <section aria-label="Agreement preview" className="p-5 sm:p-8 rounded-xl border border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)] min-w-0">
+          <section aria-label="Agreement preview" className="p-5 sm:p-8 rounded-xl border border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)] min-w-0">
             {executedError ? (
               <p role="alert" className="text-sm text-[var(--andromeda-error)]">
                 The signed copy of this agreement couldn&apos;t be read or doesn&apos;t verify against its hashes, so it isn&apos;t shown. Check the

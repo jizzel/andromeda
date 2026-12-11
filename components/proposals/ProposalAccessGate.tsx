@@ -147,7 +147,7 @@ export function ProposalAccessGate({
               value={accessCode}
               onChange={(e) => setAccessCode(e.target.value)}
               placeholder="Enter access code"
-              className="w-full pl-12 pr-12 py-3 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent transition-all text-center text-lg tracking-widest uppercase"
+              className="w-full pl-12 pr-12 py-3 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent transition-all text-center text-lg tracking-widest uppercase"
               autoComplete="off"
               autoFocus
               disabled={isLoading}

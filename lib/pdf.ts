@@ -70,9 +70,9 @@ export const renderProposalPdf = (origin: string, proposalId: string) => renderP
 /** The executed agreement (`/proposal/[id]/agreement/print`, rendered from its signed snapshot). */
 export const renderAgreementPdf = (origin: string, proposalId: string) => renderPrintRoute(origin, proposalId, "agreement");
 
-/** The one-page capabilities statement (`/capabilities/print`, public: no token). */
+/** The one-page capabilities statement (`/what-i-do/print`, public: no token). */
 export async function renderCapabilitiesPdf(origin: string): Promise<Buffer> {
-  const url = new URL("/capabilities/print", trustedRenderOrigin(origin));
+  const url = new URL("/what-i-do/print", trustedRenderOrigin(origin));
   const bypass = process.env.VERCEL_AUTOMATION_BYPASS_SECRET;
   if (bypass) {
     url.searchParams.set("x-vercel-protection-bypass", bypass);

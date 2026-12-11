@@ -9,7 +9,7 @@ import { useAnalytics } from "@/lib/hooks/useAnalytics";
 import { buttonClass, secondaryButtonClass } from "./styles";
 
 /**
- * The few interactive parts of the server-rendered /capabilities page:
+ * The few interactive parts of the server-rendered /what-i-do page:
  * view tracking, proof links and the call-to-action buttons.
  */
 
@@ -72,7 +72,7 @@ export function CapabilitiesCta() {
 export function StatementDownloadLink({ className, children }: { className?: string; children: ReactNode }) {
   const { trackCTAClicked } = useAnalytics();
   return (
-    <a href="/api/capabilities/pdf" download onClick={() => trackCTAClicked({ type: "download", location: "capabilities_page" })} className={className}>
+    <a href="/api/what-i-do/pdf" download onClick={() => trackCTAClicked({ type: "download", location: "capabilities_page" })} className={className}>
       {children}
     </a>
   );

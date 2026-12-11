@@ -18,7 +18,7 @@ function Particles() {
     const updateMaterial = () => {
       if (materialRef.current) {
         const isLight = document.documentElement.classList.contains('light');
-        const color = isLight ? "#8B7355" : "#F5EBDD";
+        const color = isLight ? "#806A4F" : "#F5EBDD";
         const opacity = isLight ? 0.4 : 0.6;
         materialRef.current.color.set(color);
         materialRef.current.opacity = opacity;
@@ -86,26 +86,6 @@ function Particles() {
 
 export function HeroBackground() {
   const isMobile = useIsMobile();
-  const [bgColor, setBgColor] = useState("#0F111A");
-
-  useEffect(() => {
-    const updateColors = () => {
-      const isLight = document.documentElement.classList.contains('light');
-      setBgColor(isLight ? "#FAFAFA" : "#0F111A");
-    };
-
-    // Set initial colors
-    updateColors();
-
-    // Watch for theme changes
-    const observer = new MutationObserver(updateColors);
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ['class']
-    });
-
-    return () => observer.disconnect();
-  }, []);
 
   // Mobile fallback: CSS gradient using CSS variables
   if (isMobile) {
@@ -120,7 +100,9 @@ export function HeroBackground() {
     <div className="absolute inset-0 -z-10">
       <Canvas
         camera={{ position: [0, 0, 15], fov: 75 }}
-        style={{ background: bgColor }}
+        // The theme token, so the canvas follows the palette (and theme
+        // switches) without JS.
+        style={{ background: "var(--andromeda-primary)" }}
       >
         <ambientLight intensity={0.5} />
         <Particles />

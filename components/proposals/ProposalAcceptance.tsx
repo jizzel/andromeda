@@ -212,7 +212,7 @@ export function ProposalAcceptance({
 
                   {/* Selections summary */}
                   {(recordedPackage || recordedPlan) && (
-                    <div className="space-y-2 mb-6 p-4 rounded-lg bg-white/5 light:bg-black/5">
+                    <div className="space-y-2 mb-6 p-4 rounded-lg bg-white/5 light:bg-ink/5">
                       {recordedPackage && (
                         <div className="flex items-center gap-2 text-sm">
                           <Package className="w-4 h-4 text-[var(--andromeda-accent-beige)] shrink-0" />
@@ -263,7 +263,7 @@ export function ProposalAcceptance({
 
                   {/* Selections summary */}
                   {(recordedPackage || recordedPlan) && (
-                    <div className="space-y-2 mb-6 p-4 rounded-lg bg-white/5 light:bg-black/5">
+                    <div className="space-y-2 mb-6 p-4 rounded-lg bg-white/5 light:bg-ink/5">
                       {recordedPackage && (
                         <div className="flex items-center gap-2 text-sm">
                           <Package className="w-4 h-4 text-amber-400 shrink-0" />
@@ -316,7 +316,7 @@ export function ProposalAcceptance({
   if (isExpired) return null;
 
   return (
-    <section className="w-full py-16 px-6 border-t border-white/5 light:border-black/5">
+    <section className="w-full py-16 px-6 border-t border-white/5 light:border-ink/5">
       <div className="max-w-2xl mx-auto">
         <ScrollReveal>
           <p className="text-sm font-medium text-[var(--andromeda-accent-beige)] uppercase tracking-widest mb-3">
@@ -404,7 +404,7 @@ export function ProposalAcceptance({
               className={`w-full text-left p-5 rounded-xl border transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--andromeda-accent-beige)]/50 ${
                 responseMode === "accepted"
                   ? "bg-[var(--andromeda-accent-beige)]/10 border-[var(--andromeda-accent-beige)]/60"
-                  : "bg-[var(--andromeda-secondary)] border-white/10 light:border-black/10 hover:border-[var(--andromeda-accent-beige)]/30"
+                  : "bg-[var(--andromeda-secondary)] border-white/10 light:border-ink/10 hover:border-[var(--andromeda-accent-beige)]/30"
               }`}
             >
               <div className="flex items-start gap-3">
@@ -412,7 +412,7 @@ export function ProposalAcceptance({
                   className={`mt-0.5 w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors ${
                     responseMode === "accepted"
                       ? "border-[var(--andromeda-accent-beige)] bg-[var(--andromeda-accent-beige)]"
-                      : "border-white/30 light:border-black/30"
+                      : "border-white/30 light:border-ink/30"
                   }`}
                 >
                   {responseMode === "accepted" && (
@@ -442,7 +442,7 @@ export function ProposalAcceptance({
               className={`w-full text-left p-5 rounded-xl border transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--andromeda-accent-beige)]/50 ${
                 responseMode === "counter"
                   ? "bg-[var(--andromeda-accent-beige)]/10 border-[var(--andromeda-accent-beige)]/60"
-                  : "bg-[var(--andromeda-secondary)] border-white/10 light:border-black/10 hover:border-[var(--andromeda-accent-beige)]/30"
+                  : "bg-[var(--andromeda-secondary)] border-white/10 light:border-ink/10 hover:border-[var(--andromeda-accent-beige)]/30"
               }`}
             >
               <div className="flex items-start gap-3">
@@ -450,7 +450,7 @@ export function ProposalAcceptance({
                   className={`mt-0.5 w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors ${
                     responseMode === "counter"
                       ? "border-[var(--andromeda-accent-beige)] bg-[var(--andromeda-accent-beige)]"
-                      : "border-white/30 light:border-black/30"
+                      : "border-white/30 light:border-ink/30"
                   }`}
                 >
                   {responseMode === "counter" && (
@@ -495,7 +495,7 @@ export function ProposalAcceptance({
                   onChange={(e) => setCounterNote(e.target.value)}
                   rows={4}
                   placeholder="e.g. I'd prefer to split the initial payment into two installments…"
-                  className="w-full px-4 py-3 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/40 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent transition-all resize-none text-sm"
+                  className="w-full px-4 py-3 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 text-[var(--andromeda-text-primary)] placeholder:text-[var(--andromeda-text-secondary)]/40 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 focus:border-transparent transition-all resize-none text-sm"
                 />
               </motion.div>
             )}
@@ -520,7 +520,7 @@ export function ProposalAcceptance({
                     className={`mt-0.5 w-5 h-5 rounded border-2 flex items-center justify-center shrink-0 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--andromeda-accent-beige)]/50 ${
                       confirmed
                         ? "bg-[var(--andromeda-accent-beige)] border-[var(--andromeda-accent-beige)]"
-                        : "border-white/30 light:border-black/30 group-hover:border-[var(--andromeda-accent-beige)]/40"
+                        : "border-white/30 light:border-ink/30 group-hover:border-[var(--andromeda-accent-beige)]/40"
                     }`}
                   >
                     {confirmed && (

@@ -26,7 +26,7 @@ export function EngagementTermsSection({ engagement }: EngagementTermsSectionPro
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
           <ScrollReveal>
-            <div className="p-5 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10">
+            <div className="p-5 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10">
               <div className="flex items-center gap-2 mb-2 text-[var(--andromeda-accent-beige)]">
                 <Hourglass className="w-4 h-4" />
                 <span className="text-xs uppercase tracking-wider font-semibold">Minimum</span>
@@ -38,7 +38,7 @@ export function EngagementTermsSection({ engagement }: EngagementTermsSectionPro
           </ScrollReveal>
 
           <ScrollReveal delay={0.1}>
-            <div className="p-5 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10">
+            <div className="p-5 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10">
               <div className="flex items-center gap-2 mb-2 text-[var(--andromeda-accent-beige)]">
                 <CalendarClock className="w-4 h-4" />
                 <span className="text-xs uppercase tracking-wider font-semibold">Recommended</span>

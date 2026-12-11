@@ -71,7 +71,7 @@ export function ProposalPricing({ packages, selectedId: liveSelectedId, onSelect
                       ? "bg-gradient-to-br from-[var(--andromeda-accent-beige)]/20 to-[var(--andromeda-accent-beige)]/5 border-2 border-[var(--andromeda-accent-beige)]"
                       : pkg.recommended && !interactive
                         ? "bg-gradient-to-br from-[var(--andromeda-accent-beige)]/20 to-[var(--andromeda-accent-beige)]/5 border-2 border-[var(--andromeda-accent-beige)]/50"
-                        : "bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10"
+                        : "bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10"
                   } ${dimmed ? "opacity-40" : ""}`}
                 >
                   {/* Selected indicator */}
@@ -150,7 +150,7 @@ export function ProposalPricing({ packages, selectedId: liveSelectedId, onSelect
                   </div>
 
                   {/* Comment */}
-                  <p className="text-sm text-[var(--andromeda-text-secondary)] italic border-t border-white/10 light:border-black/10 pt-4">
+                  <p className="text-sm text-[var(--andromeda-text-secondary)] italic border-t border-white/10 light:border-ink/10 pt-4">
                     {pkg.comment}
                   </p>
                 </motion.div>

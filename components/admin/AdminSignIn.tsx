@@ -109,7 +109,7 @@ export function AdminSignIn() {
               autoComplete="one-time-code"
               autoFocus
               placeholder="000000"
-              className="w-full text-center text-2xl tracking-[0.5em] font-mono py-3 mb-4 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50"
+              className="w-full text-center text-2xl tracking-[0.5em] font-mono py-3 mb-4 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50"
             />
             <button
               type="submit"

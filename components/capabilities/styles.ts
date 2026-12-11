@@ -1,4 +1,4 @@
-/** Shared class names for the /capabilities page (server and client parts). */
+/** Shared class names for the /what-i-do page (server and client parts). */
 
 export const cardClass = "bg-[var(--andromeda-secondary)] rounded-lg border border-white/10 light:border-black/10";
 

@@ -115,7 +115,7 @@ export default async function ClientAgreementPage({ params }: { params: Promise<
           </p>
         </header>
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_24rem] items-start">
-          <section aria-label="Agreement" className="p-5 sm:p-8 rounded-xl border border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)] min-w-0">
+          <section aria-label="Agreement" className="p-5 sm:p-8 rounded-xl border border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)] min-w-0">
             <AgreementDocument
               record={record}
               template={template}

@@ -12,7 +12,7 @@ import type { ProposalIssue } from "@/lib/proposal-schema";
 
 export const inputClass =
   "w-full px-2 py-1.5 rounded bg-[var(--andromeda-primary)] border text-sm focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/40 disabled:opacity-50";
-const borderFor = (error?: string) => (error ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-black/10");
+const borderFor = (error?: string) => (error ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-ink/10");
 
 /** Looks up errors by path: exact matches for fields, prefix counts for cards. */
 export class IssueIndex {
@@ -66,7 +66,7 @@ export function Toggle({
       onClick={() => onChange(!checked)}
       className="inline-flex items-center gap-2 text-sm disabled:opacity-50"
     >
-      <span className={`relative w-9 h-5 rounded-full transition-colors ${checked ? "bg-[var(--andromeda-accent-beige)]" : "bg-white/15 light:bg-black/15"}`}>
+      <span className={`relative w-9 h-5 rounded-full transition-colors ${checked ? "bg-[var(--andromeda-accent-beige)]" : "bg-white/15 light:bg-ink/15"}`}>
         <span className={`absolute top-0.5 w-4 h-4 rounded-full bg-[var(--andromeda-primary)] transition-[left] ${checked ? "left-[18px]" : "left-0.5"}`} />
       </span>
       {checked ? on : off}
@@ -197,7 +197,7 @@ export function MiniButton({ title, onClick, disabled, children }: { title: stri
       aria-label={title}
       disabled={disabled}
       onClick={onClick}
-      className="p-1 rounded text-[var(--andromeda-text-secondary)] hover:text-[var(--andromeda-text-primary)] hover:bg-white/5 light:hover:bg-black/5 disabled:opacity-30 disabled:pointer-events-none"
+      className="p-1 rounded text-[var(--andromeda-text-secondary)] hover:text-[var(--andromeda-text-primary)] hover:bg-white/5 light:hover:bg-ink/5 disabled:opacity-30 disabled:pointer-events-none"
     >
       {children}
     </button>
@@ -250,7 +250,7 @@ export function ItemCard({
   }, []);
 
   return (
-    <div ref={cardRef} data-card className="rounded-lg border border-white/10 light:border-black/10 bg-[var(--andromeda-primary)]/40">
+    <div ref={cardRef} data-card className="rounded-lg border border-white/10 light:border-ink/10 bg-[var(--andromeda-primary)]/40">
       <div className="flex items-center gap-2 px-3 py-2">
         <button
           type="button"

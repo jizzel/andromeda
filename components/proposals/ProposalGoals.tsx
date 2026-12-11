@@ -51,7 +51,7 @@ export function ProposalGoals({ goals }: ProposalGoalsProps) {
                 <motion.div
                   whileHover={{ y: -4 }}
                   transition={{ duration: 0.2 }}
-                  className="h-full p-6 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10"
+                  className="h-full p-6 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10"
                 >
                   <div className="flex items-start gap-4">
                     <div className="flex-shrink-0 p-3 rounded-lg bg-[var(--andromeda-accent-beige)]/10">

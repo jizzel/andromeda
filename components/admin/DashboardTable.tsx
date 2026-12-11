@@ -10,14 +10,14 @@ import { CopyButton } from "./CopyButton";
 import { DuplicateButton } from "./DuplicateButton";
 
 const STATE_META: Record<LifecycleState, { label: string; className: string }> = {
-  draft: { label: "Draft", className: "bg-white/5 light:bg-black/5 text-[var(--andromeda-text-secondary)]" },
+  draft: { label: "Draft", className: "bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-secondary)]" },
   sent: { label: "Sent", className: "bg-[var(--andromeda-highlight)]/15 text-[var(--andromeda-highlight)]" },
   expiring: { label: "Expiring", className: "bg-amber-500/15 text-amber-500" },
   expired: { label: "Expired", className: "bg-[var(--andromeda-error)]/10 text-[var(--andromeda-error)]" },
   changes_requested: { label: "Changes requested", className: "bg-amber-500/15 text-amber-500" },
   revised: { label: "Revised · awaiting client", className: "bg-[var(--andromeda-highlight)]/15 text-[var(--andromeda-highlight)]" },
   accepted: { label: "Accepted", className: "bg-[var(--andromeda-success)]/15 text-[var(--andromeda-success)]" },
-  unknown: { label: "Unknown", className: "bg-white/5 light:bg-black/5 text-[var(--andromeda-text-secondary)]" },
+  unknown: { label: "Unknown", className: "bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-secondary)]" },
 };
 
 // States that need Joseph to do something, shown first in the summary.
@@ -60,7 +60,7 @@ export function DashboardTable({ rows, siteUrl }: { rows: DashboardRow[]; siteUr
       </div>
 
       {rows.length === 0 && (
-        <p className="px-4 py-10 text-center text-[var(--andromeda-text-secondary)] rounded-xl border border-white/10 light:border-black/10">
+        <p className="px-4 py-10 text-center text-[var(--andromeda-text-secondary)] rounded-xl border border-white/10 light:border-ink/10">
           No proposals found on the sheet.
         </p>
       )}
@@ -71,7 +71,7 @@ export function DashboardTable({ rows, siteUrl }: { rows: DashboardRow[]; siteUr
           {rows.map((row) => {
             const open = expanded.has(row.id);
             return (
-              <li key={row.id} className="rounded-xl border border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)]/40 p-4">
+              <li key={row.id} className="rounded-xl border border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)]/40 p-4">
                 <div className="flex items-start justify-between gap-3">
                   <ProposalTitle row={row} />
                 </div>
@@ -97,7 +97,7 @@ export function DashboardTable({ rows, siteUrl }: { rows: DashboardRow[]; siteUr
                     <LabelledProgress label="Tracker" value={row.tracker} />
                   </div>
                 )}
-                <div className="mt-4 pt-3 border-t border-white/5 light:border-black/5">
+                <div className="mt-4 pt-3 border-t border-white/5 light:border-ink/5">
                   <RowActions row={row} siteUrl={siteUrl} ids={ids} />
                 </div>
               </li>
@@ -108,7 +108,7 @@ export function DashboardTable({ rows, siteUrl }: { rows: DashboardRow[]; siteUr
 
       {/* Tablet and up: table */}
       {rows.length > 0 && (
-        <div className="hidden md:block overflow-x-auto rounded-xl border border-white/10 light:border-black/10">
+        <div className="hidden md:block overflow-x-auto rounded-xl border border-white/10 light:border-ink/10">
           <table className="w-full text-sm">
             <thead className="bg-[var(--andromeda-secondary)] text-left text-xs uppercase tracking-wider text-[var(--andromeda-text-secondary)]">
               <tr>
@@ -121,12 +121,12 @@ export function DashboardTable({ rows, siteUrl }: { rows: DashboardRow[]; siteUr
                 <th className="px-4 py-3 font-semibold">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-white/5 light:divide-black/5">
+            <tbody className="divide-y divide-white/5 light:divide-ink/5">
               {rows.map((row) => {
                 const open = expanded.has(row.id);
                 return (
                   <Fragment key={row.id}>
-                    <tr className={`align-top hover:bg-white/[0.02] light:hover:bg-black/[0.02] ${open ? "bg-white/[0.02] light:bg-black/[0.02]" : ""}`}>
+                    <tr className={`align-top hover:bg-white/[0.02] light:hover:bg-ink/[0.02] ${open ? "bg-white/[0.02] light:bg-ink/[0.02]" : ""}`}>
                       <td className="px-4 py-4">
                         <ProposalTitle row={row} />
                       </td>
@@ -161,7 +161,7 @@ export function DashboardTable({ rows, siteUrl }: { rows: DashboardRow[]; siteUr
                       </td>
                     </tr>
                     {row.changeRequest && open && (
-                      <tr id={`change-request-${row.id}`} className="bg-white/[0.02] light:bg-black/[0.02]">
+                      <tr id={`change-request-${row.id}`} className="bg-white/[0.02] light:bg-ink/[0.02]">
                         <td colSpan={7} className="px-4 pb-5 pt-0">
                           <div className="md:ml-4">
                             <ChangeRequestDetails proposalId={row.id} request={row.changeRequest} />
@@ -303,7 +303,7 @@ function Progress({ value, empty }: { value: DashboardRow["assets"]; empty: stri
         </span>
         {!value.unlocked && <span className="text-[var(--andromeda-text-secondary)]/60">locked</span>}
       </div>
-      <div className="h-1.5 rounded-full bg-white/10 light:bg-black/10 overflow-hidden">
+      <div className="h-1.5 rounded-full bg-white/10 light:bg-ink/10 overflow-hidden">
         <div className="h-full bg-[var(--andromeda-accent-beige)]" style={{ width: `${pct}%` }} />
       </div>
     </div>

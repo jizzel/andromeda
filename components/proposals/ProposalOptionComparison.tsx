@@ -50,7 +50,7 @@ export function ProposalOptionComparison({ options }: ProposalOptionComparisonPr
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {options.map((option, index) => (
             <ScrollReveal key={option.id} delay={0.1 * (index + 1)}>
-              <div className="relative rounded-xl bg-gradient-to-b from-[var(--andromeda-primary)] to-[var(--andromeda-secondary)] p-6 border border-white/10 light:border-black/10">
+              <div className="relative rounded-xl bg-gradient-to-b from-[var(--andromeda-primary)] to-[var(--andromeda-secondary)] p-6 border border-white/10 light:border-ink/10">
                 {/* Badge */}
                 <div className="flex items-center justify-between mb-4">
                   <span
@@ -77,7 +77,7 @@ export function ProposalOptionComparison({ options }: ProposalOptionComparisonPr
                 </p>
 
                 {/* Timeline Badge */}
-                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 light:bg-black/5 border border-white/10 light:border-black/10 mb-6">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 light:bg-ink/5 border border-white/10 light:border-ink/10 mb-6">
                   <Clock size={14} className="text-[var(--andromeda-accent-beige)]" />
                   <span className="text-xs font-medium text-[var(--andromeda-text-primary)]">
                     {option.timeline}
@@ -150,7 +150,7 @@ export function ProposalOptionComparison({ options }: ProposalOptionComparisonPr
                 </div>
 
                 {/* Cost Breakdown - Expandable */}
-                <div className="border-t border-white/10 light:border-black/10 pt-6">
+                <div className="border-t border-white/10 light:border-ink/10 pt-6">
                   <button
                     onClick={() => toggleExpanded(option.id)}
                     disabled={printMode}
@@ -224,7 +224,7 @@ export function ProposalOptionComparison({ options }: ProposalOptionComparisonPr
 
                           {/* Commercial Model */}
                           {option.costBreakdown.commercial && (
-                            <div className="pt-4 border-t border-white/10 light:border-black/10">
+                            <div className="pt-4 border-t border-white/10 light:border-ink/10">
                               <h5 className="text-sm font-medium text-[var(--andromeda-text-primary)] mb-2">
                                 {option.costBreakdown.commercial.description}
                               </h5>

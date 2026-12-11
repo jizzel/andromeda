@@ -134,7 +134,7 @@ export function PublishRevisionDialog({
               placeholder="e.g. We've lowered the Standard package to GH₵ 11,000 and split the deposit into two payments."
               aria-invalid={tooLong}
               className={`mt-1.5 w-full px-3 py-2 rounded-lg bg-[var(--andromeda-primary)] border text-sm resize-y focus:outline-none focus:ring-2 focus:ring-[var(--andromeda-accent-beige)]/50 ${
-                tooLong ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-black/10"
+                tooLong ? "border-[var(--andromeda-error)]/60" : "border-white/10 light:border-ink/10"
               }`}
             />
             <span className={`block text-right text-xs ${tooLong ? "text-[var(--andromeda-error)]" : "text-[var(--andromeda-text-secondary)]"}`}>
@@ -174,7 +174,7 @@ export function PublishRevisionDialog({
                     setExtend(true);
                   }}
                   aria-invalid={extensionInvalid}
-                  className="px-2 py-0.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10 text-sm"
+                  className="px-2 py-0.5 rounded bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 text-sm"
                 />
               </span>
             </label>

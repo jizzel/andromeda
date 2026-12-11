@@ -30,7 +30,7 @@ export function AddOnsSection({ addOns }: AddOnsSectionProps) {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {addOns.map((addOn, idx) => (
             <ScrollReveal key={addOn.id} delay={0.08 * (idx + 1)}>
-              <div className="h-full p-5 rounded-lg bg-[var(--andromeda-secondary)]/60 border border-white/10 light:border-black/10">
+              <div className="h-full p-5 rounded-lg bg-[var(--andromeda-secondary)]/60 border border-white/10 light:border-ink/10">
                 <div className="flex items-start gap-3 mb-2">
                   <div className="flex-shrink-0 mt-0.5 p-1.5 rounded-md bg-[var(--andromeda-accent-beige)]/10">
                     <Plus className="w-3.5 h-3.5 text-[var(--andromeda-accent-beige)]" />

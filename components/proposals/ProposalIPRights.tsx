@@ -31,7 +31,7 @@ export function ProposalIPRights({ option1Terms, option2Terms, warningMessage }:
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           {/* Option 1 Terms */}
           <ScrollReveal delay={0.1}>
-            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10">
+            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10">
               <div className="flex items-center gap-2 mb-4">
                 <FileText size={18} className="text-blue-400" />
                 <h3 className="text-lg font-bold text-[var(--andromeda-text-primary)]">
@@ -71,7 +71,7 @@ export function ProposalIPRights({ option1Terms, option2Terms, warningMessage }:
 
           {/* Option 2 Terms */}
           <ScrollReveal delay={0.2}>
-            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10">
+            <div className="p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10">
               <div className="flex items-center gap-2 mb-4">
                 <FileText size={18} className="text-amber-400" />
                 <h3 className="text-lg font-bold text-[var(--andromeda-text-primary)]">

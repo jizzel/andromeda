@@ -126,7 +126,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             {project.techStack.map((tech) => (
               <span
                 key={tech}
-                className="px-3 py-1 rounded text-sm bg-[var(--andromeda-secondary)] text-[var(--andromeda-text-secondary)] border border-white/10 light:border-black/10"
+                className="px-3 py-1 rounded text-sm bg-[var(--andromeda-secondary)] text-[var(--andromeda-text-secondary)] border border-white/10 light:border-ink/10"
               >
                 {tech}
               </span>

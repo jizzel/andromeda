@@ -6,11 +6,11 @@ import { CapabilitiesView } from "@/components/capabilities/CapabilitiesView";
 export const metadata: Metadata = {
   title: "What I Do",
   description: CAPABILITIES_INTRO,
-  alternates: { canonical: "/capabilities" },
+  alternates: { canonical: "/what-i-do" },
   openGraph: {
     title: `What I Do: ${profile.name}`,
     description: CAPABILITIES_INTRO,
-    url: `${profile.siteUrl}/capabilities`,
+    url: `${profile.siteUrl}/what-i-do`,
     type: "website",
   },
   twitter: {

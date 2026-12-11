@@ -55,7 +55,7 @@ export function ProposalSubscriptionTiers({
                   return (
                     <tr
                       key={tier.id}
-                      className={`border-b border-white/10 light:border-black/10 ${
+                      className={`border-b border-white/10 light:border-ink/10 ${
                         isRecommended
                           ? "bg-[var(--andromeda-accent-beige)]/10"
                           : "bg-[var(--andromeda-primary)]"
@@ -111,7 +111,7 @@ export function ProposalSubscriptionTiers({
                   className={`p-6 rounded-xl border ${
                     isRecommended
                       ? "bg-[var(--andromeda-accent-beige)]/10 border-[var(--andromeda-accent-beige)]/30"
-                      : "bg-[var(--andromeda-primary)] border-white/10 light:border-black/10"
+                      : "bg-[var(--andromeda-primary)] border-white/10 light:border-ink/10"
                   }`}
                 >
                   <div className="flex items-center justify-between mb-4">

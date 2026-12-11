@@ -42,7 +42,7 @@ export function ProposalMaintenance({ maintenance }: ProposalMaintenanceProps) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
           {/* Inclusions Column */}
           <ScrollReveal delay={0.2} className="lg:col-span-1">
-            <div className="p-8 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 h-full">
+            <div className="p-8 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 h-full">
               <div className="flex items-center gap-2 mb-6">
                 <Settings className="w-5 h-5 text-[var(--andromeda-accent-beige)]" />
                 <h3 className="text-sm font-semibold text-[var(--andromeda-text-primary)] uppercase tracking-wider">
@@ -73,7 +73,7 @@ export function ProposalMaintenance({ maintenance }: ProposalMaintenanceProps) {
 
           {/* Exclusions Column */}
           <ScrollReveal delay={0.4} className="lg:col-span-1">
-            <div className="p-8 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 h-full">
+            <div className="p-8 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 h-full">
               <div className="flex items-center gap-2 mb-6">
                 <X className="w-5 h-5 text-red-400" />
                 <h3 className="text-sm font-semibold text-[var(--andromeda-text-primary)] uppercase tracking-wider">
@@ -116,7 +116,7 @@ export function ProposalMaintenance({ maintenance }: ProposalMaintenanceProps) {
               ))}
               
               {maintenance.note && (
-                <div className="mt-auto p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 flex gap-3">
+                <div className="mt-auto p-6 rounded-xl bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 flex gap-3">
                   <Info className="w-5 h-5 text-[var(--andromeda-accent-beige)] flex-shrink-0 mt-0.5" />
                   <p className="text-xs text-[var(--andromeda-text-secondary)] leading-relaxed italic">
                     {maintenance.note}

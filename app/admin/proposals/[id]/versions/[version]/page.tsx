@@ -44,7 +44,7 @@ export default async function AdminProposalVersionPage({ params }: { params: Pro
 
   return (
     <div>
-      <div className="sticky top-0 z-30 border-b border-white/10 light:border-black/10 bg-[var(--andromeda-primary)]/95 backdrop-blur">
+      <div className="sticky top-0 z-30 border-b border-white/10 light:border-ink/10 bg-[var(--andromeda-primary)]/95 backdrop-blur">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
           <AdminBreadcrumb
             items={[

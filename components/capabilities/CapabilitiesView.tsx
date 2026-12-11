@@ -24,7 +24,7 @@ import { CAPABILITY_ICONS } from "./icons";
 import { cardClass, pillClass, secondaryButtonClass } from "./styles";
 
 /**
- * "What I Do" (/capabilities): advising and design, the software Joseph
+ * "What I Do" (/what-i-do): advising and design, the software Joseph
  * builds ("What I Build"), and putting it to work, each with evidence from
  * real projects, plus how to engage him. Made to be shared as a link;
  * content lives in `constants/capability-catalogue.ts`.
@@ -36,12 +36,12 @@ export function CapabilitiesView() {
     <main className="relative w-full min-h-screen bg-[var(--andromeda-primary)] pt-24 pb-24 px-6">
       <CapabilitiesViewTracker />
       <div className="max-w-6xl mx-auto">
-        <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Capabilities" }]} />
+        <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "What I Do" }]} />
 
         {/* Header */}
         <ScrollReveal>
           <header className="max-w-3xl mb-12">
-            <p className="text-xs font-semibold uppercase tracking-widest text-[var(--andromeda-accent-beige)] mb-3">Capabilities</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-[var(--andromeda-accent-beige)] mb-3">How I can help</p>
             <h1 className="text-4xl md:text-5xl font-bold text-[var(--andromeda-text-primary)] mb-5">What I Do</h1>
             <p className="text-lg text-[var(--andromeda-text-secondary)] leading-relaxed">{CAPABILITIES_INTRO}</p>
             <p className="mt-4 flex items-start gap-2 text-sm text-[var(--andromeda-text-secondary)]">
@@ -116,7 +116,7 @@ export function CapabilitiesView() {
               </h2>
               <p className="text-[var(--andromeda-text-secondary)] mb-8">The tools behind the work above.</p>
             </ScrollReveal>
-            <dl className={`${cardClass} divide-y divide-white/10 light:divide-black/10 print-avoid-break`}>
+            <dl className={`${cardClass} divide-y divide-white/10 light:divide-ink/10 print-avoid-break`}>
               {TECH_EXPERTISE.map((row) => (
                 <div key={row.area} className="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-2 px-5 py-4">
                   <dt className="text-sm font-semibold text-[var(--andromeda-text-primary)]">{row.area}</dt>
@@ -124,7 +124,7 @@ export function CapabilitiesView() {
                     {row.items.map((tech) => (
                       <span
                         key={tech}
-                        className="px-2 py-0.5 rounded text-xs bg-[var(--andromeda-primary)] text-[var(--andromeda-text-secondary)] border border-white/10 light:border-black/10"
+                        className="px-2 py-0.5 rounded text-xs bg-[var(--andromeda-primary)] text-[var(--andromeda-text-secondary)] border border-white/10 light:border-ink/10"
                       >
                         {tech}
                       </span>
@@ -159,7 +159,7 @@ export function CapabilitiesView() {
               Introducing me to someone?
             </h2>
             <p className="text-[var(--andromeda-text-secondary)] mb-5">Copy this short introduction and send it with the link or the one-page PDF.</p>
-            <blockquote className="mb-5 rounded border border-white/10 light:border-black/10 bg-[var(--andromeda-primary)] p-4 text-sm leading-relaxed text-[var(--andromeda-text-primary)] select-all">
+            <blockquote className="mb-5 rounded border border-white/10 light:border-ink/10 bg-[var(--andromeda-primary)] p-4 text-sm leading-relaxed text-[var(--andromeda-text-primary)] select-all">
               {REFERRAL_INTRO}
             </blockquote>
             <div className="flex flex-wrap gap-3">
@@ -225,14 +225,14 @@ function CapabilityItem({ item, stage, heading }: { item: CatalogueItem; stage: 
         {item.examples.map((example) => (
           <li
             key={example}
-            className="px-2 py-0.5 rounded text-xs bg-[var(--andromeda-primary)] text-[var(--andromeda-text-secondary)] border border-white/10 light:border-black/10"
+            className="px-2 py-0.5 rounded text-xs bg-[var(--andromeda-primary)] text-[var(--andromeda-text-secondary)] border border-white/10 light:border-ink/10"
           >
             {example}
           </li>
         ))}
       </ul>
       {item.proof?.length ? (
-        <div className="mt-auto pt-4 border-t border-white/10 light:border-black/10">
+        <div className="mt-auto pt-4 border-t border-white/10 light:border-ink/10">
           {isDelivered(item) ? (
             <p className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--andromeda-accent-beige)] mb-1.5">
               <BadgeCheck className="w-3.5 h-3.5" aria-hidden /> {evidenceLabel(stage)}

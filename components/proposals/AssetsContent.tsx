@@ -61,11 +61,11 @@ const PRIORITY_PILL: Record<AssetItemPriority, { label: string; classes: string 
   },
   recommended: {
     label: "Recommended",
-    classes: "bg-white/5 text-[var(--andromeda-text-secondary)] border-white/15 light:bg-black/5 light:border-black/15",
+    classes: "bg-white/5 text-[var(--andromeda-text-secondary)] border-white/15 light:bg-ink/5 light:border-ink/15",
   },
   optional: {
     label: "Optional",
-    classes: "bg-transparent text-[var(--andromeda-text-secondary)]/70 border-white/10 light:border-black/10",
+    classes: "bg-transparent text-[var(--andromeda-text-secondary)]/70 border-white/10 light:border-ink/10",
   },
 };
 
@@ -251,7 +251,7 @@ export function AssetsContent({ proposalId, accessCode, assets, clientName }: As
                   {loading ? "-" : `${progressPercent}%`}
                 </span>
               </div>
-              <div className="h-1.5 w-full rounded-full bg-white/10 light:bg-black/10 overflow-hidden">
+              <div className="h-1.5 w-full rounded-full bg-white/10 light:bg-ink/10 overflow-hidden">
                 <motion.div
                   className="h-full rounded-full bg-[var(--andromeda-accent-beige)]"
                   initial={{ width: 0 }}
@@ -303,7 +303,7 @@ export function AssetsContent({ proposalId, accessCode, assets, clientName }: As
                   <motion.div
                     whileHover={{ y: -2 }}
                     transition={{ duration: 0.2 }}
-                    className="p-6 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-black/10 h-full flex flex-col"
+                    className="p-6 rounded-lg bg-[var(--andromeda-secondary)] border border-white/10 light:border-ink/10 h-full flex flex-col"
                   >
                     {/* Card header */}
                     <div className="flex items-start gap-4 mb-5">
@@ -326,12 +326,12 @@ export function AssetsContent({ proposalId, accessCode, assets, clientName }: As
                     {(category.minimumCount || category.deadline) && (
                       <div className="flex flex-wrap gap-3 mb-4">
                         {category.minimumCount && (
-                          <span className="text-xs px-2.5 py-1 rounded-full bg-white/5 light:bg-black/5 text-[var(--andromeda-text-secondary)]">
+                          <span className="text-xs px-2.5 py-1 rounded-full bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-secondary)]">
                             Min. {category.minimumCount} items
                           </span>
                         )}
                         {category.deadline && (
-                          <span className="text-xs px-2.5 py-1 rounded-full bg-white/5 light:bg-black/5 text-[var(--andromeda-text-secondary)]">
+                          <span className="text-xs px-2.5 py-1 rounded-full bg-white/5 light:bg-ink/5 text-[var(--andromeda-text-secondary)]">
                             <Clock className="w-3 h-3 inline mr-1 opacity-70" />
                             {category.deadline}
                           </span>
@@ -363,7 +363,7 @@ export function AssetsContent({ proposalId, accessCode, assets, clientName }: As
                                 {isChecked ? (
                                   <CheckCircle2 className="w-4 h-4 text-[var(--andromeda-accent-beige)]" />
                                 ) : (
-                                  <span className="w-4 h-4 rounded-full border border-white/30 light:border-black/30 group-hover:border-[var(--andromeda-accent-beige)]/60 transition-colors inline-block" />
+                                  <span className="w-4 h-4 rounded-full border border-white/30 light:border-ink/30 group-hover:border-[var(--andromeda-accent-beige)]/60 transition-colors inline-block" />
                                 )}
                               </span>
                               <span
@@ -395,7 +395,7 @@ export function AssetsContent({ proposalId, accessCode, assets, clientName }: As
 
                     {/* Category note */}
                     {category.note && (
-                      <p className="text-xs text-[var(--andromeda-text-secondary)]/60 mt-4 pt-4 border-t border-white/10 light:border-black/10">
+                      <p className="text-xs text-[var(--andromeda-text-secondary)]/60 mt-4 pt-4 border-t border-white/10 light:border-ink/10">
                         {category.note}
                       </p>
                     )}

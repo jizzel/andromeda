@@ -46,9 +46,9 @@ export function ConnectSection() {
   const getButtonStyles = (isHovered: boolean) => {
     if (isLightTheme) {
       return {
-        color: "#1A1A1A", // Dark text for light mode
-        borderColor: isHovered ? "rgba(139, 115, 85, 0.5)" : "rgba(102, 102, 102, 0.3)",
-        backgroundColor: isHovered ? "rgba(0, 0, 0, 0.05)" : "transparent",
+        color: "var(--andromeda-text-primary)",
+        borderColor: isHovered ? "rgba(139, 115, 85, 0.5)" : "rgba(95, 90, 82, 0.3)",
+        backgroundColor: isHovered ? "rgba(34, 32, 28, 0.05)" : "transparent",
       };
     } else {
       return {

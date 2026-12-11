@@ -46,7 +46,7 @@ export function ProposalHero({ title, subtitle, clientName, backgroundImage, iss
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <span className="inline-block px-4 py-2 mb-6 text-sm font-medium tracking-wider uppercase bg-[var(--andromeda-accent-beige)]/20 text-[var(--andromeda-accent-beige)] rounded-full border border-[var(--andromeda-accent-beige)]/30">
+          <span className="inline-block px-4 py-2 mb-6 text-sm font-medium tracking-wider uppercase bg-[var(--andromeda-on-photo)]/15 text-[var(--andromeda-on-photo)] rounded-full border border-[var(--andromeda-on-photo)]/30">
             Proposal
           </span>
         </motion.div>
@@ -73,7 +73,7 @@ export function ProposalHero({ title, subtitle, clientName, backgroundImage, iss
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="text-xl md:text-2xl font-semibold text-[var(--andromeda-accent-beige)]"
+          className="text-xl md:text-2xl font-semibold text-[var(--andromeda-on-photo)]"
         >
           {clientName}
         </motion.p>
@@ -91,13 +91,14 @@ export function ProposalHero({ title, subtitle, clientName, backgroundImage, iss
         )}
       </div>
 
-      {/* Scroll Indicator */}
+      {/* Scroll Indicator: sits where the overlay fades into the page
+          background, so it takes the page's text colour in light mode. */}
       <motion.button
         onClick={scrollToContent}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.6, delay: 1 }}
-        className="print:hidden absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-white/60 hover:text-white transition-colors cursor-pointer"
+        className="print:hidden absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-white/60 hover:text-white light:text-ink/70 light:hover:text-ink transition-colors cursor-pointer"
         aria-label="Scroll to content"
       >
         <span className="text-sm tracking-wider uppercase">Scroll</span>

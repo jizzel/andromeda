@@ -15,8 +15,8 @@ const host = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\
 
 /**
  * The one-page "Software Engineering & Solutions Capabilities Statement"
- * (rendered to PDF from /capabilities/print). Built from the same catalogue
- * as /capabilities, condensed to fit a single A4 page: keep it that way when
+ * (rendered to PDF from /what-i-do/print). Built from the same catalogue
+ * as /what-i-do, condensed to fit a single A4 page: keep it that way when
  * adding content (the PDF route is checked to produce exactly one page).
  * Blocks are divs, not sections: the proposal print CSS pads `main section`.
  */
@@ -30,7 +30,7 @@ export function CapabilitiesStatement() {
         </p>
         <p className="mt-1.5">{CAPABILITIES_INTRO}</p>
         <p className="mt-1.5 flex items-center gap-1 text-[9.5px]">
-          <Check className="h-3 w-3 text-emerald-700" aria-hidden /> marks areas backed by delivered work; case studies at {host(profile.siteUrl)}/capabilities.
+          <Check className="h-3 w-3 text-emerald-700" aria-hidden /> marks areas backed by delivered work; case studies at {host(profile.siteUrl)}/what-i-do.
         </p>
       </header>
 
@@ -83,7 +83,7 @@ export function CapabilitiesStatement() {
         <p className="text-[var(--andromeda-text-primary)]">
           {profile.email} · {host(profile.siteUrl)} · {host(socialLinks.linkedin)}
         </p>
-        <p className="mt-0.5">Full profile with case studies: {host(profile.siteUrl)}/capabilities</p>
+        <p className="mt-0.5">Full profile with case studies: {host(profile.siteUrl)}/what-i-do</p>
       </footer>
     </article>
   );

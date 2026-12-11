@@ -46,6 +46,24 @@ const nextConfig: NextConfig = {
         destination: '/perspective/:path*',
         permanent: true,
       },
+      // The "What I Do" page was /capabilities; keep shared links and the
+      // statement download working.
+      {
+        source: '/capabilities',
+        destination: '/what-i-do',
+        permanent: true,
+      },
+      // The printable statement (/capabilities/print) is public too.
+      {
+        source: '/capabilities/:path*',
+        destination: '/what-i-do/:path*',
+        permanent: true,
+      },
+      {
+        source: '/api/capabilities/pdf',
+        destination: '/api/what-i-do/pdf',
+        permanent: true,
+      },
     ];
   },
   async headers() {

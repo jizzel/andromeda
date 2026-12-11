@@ -39,7 +39,7 @@ const draftOf = (record: AgreementRecord | null, fallback: Draft): Draft =>
     ? { templateId: record.templateId, templateVersion: record.templateVersion, organisation: record.provider.organisation ?? "", offerValidUntil: record.offerValidUntil, specialTerms: record.specialTerms }
     : fallback;
 
-const borderClass = "border-white/10 light:border-black/10";
+const borderClass = "border-white/10 light:border-ink/10";
 
 /**
  * Prepare and sign the agreement. Edits are saved as a draft (the preview on
@@ -237,7 +237,7 @@ export function AgreementPanel({
           type="button"
           disabled={draft.specialTerms.length >= MAX_SPECIAL_TERMS}
           onClick={() => setDraft({ ...draft, specialTerms: [...draft.specialTerms, { id: "", clause: "", text: "" }] })}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs border border-dashed border-white/20 light:border-black/20 hover:border-[var(--andromeda-accent-beige)]/60 hover:text-[var(--andromeda-accent-beige)] disabled:opacity-40"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs border border-dashed border-white/20 light:border-ink/20 hover:border-[var(--andromeda-accent-beige)]/60 hover:text-[var(--andromeda-accent-beige)] disabled:opacity-40"
         >
           <Plus className="w-3.5 h-3.5" /> Add special term
         </button>
@@ -432,7 +432,7 @@ function MiniIcon({ title, onClick, disabled, children }: { title: string; onCli
       aria-label={title}
       disabled={disabled}
       onClick={onClick}
-      className="p-1 rounded text-[var(--andromeda-text-secondary)] hover:text-[var(--andromeda-text-primary)] hover:bg-white/5 light:hover:bg-black/5 disabled:opacity-30"
+      className="p-1 rounded text-[var(--andromeda-text-secondary)] hover:text-[var(--andromeda-text-primary)] hover:bg-white/5 light:hover:bg-ink/5 disabled:opacity-30"
     >
       {children}
     </button>

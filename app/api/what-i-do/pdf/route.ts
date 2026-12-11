@@ -8,7 +8,7 @@ export const maxDuration = 60;
 
 /**
  * The one-page capabilities statement as a PDF (public). Rendered from
- * /capabilities/print, cached per instance and on Vercel's CDN (a day, then
+ * /what-i-do/print, cached per instance and on Vercel's CDN (a day, then
  * revalidated), so Chromium runs rarely; a new deployment starts fresh.
  *
  * Only the bare URL renders: any query string gets a permanent redirect to it,

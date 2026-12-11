@@ -45,7 +45,7 @@ function PhaseCard({ phase, index }: { phase: Phase; index: number }) {
   return (
     <ScrollReveal delay={0.1 * (index + 1)}>
       <motion.div
-        className="rounded-xl overflow-hidden bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10"
+        className="rounded-xl overflow-hidden bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10"
         whileHover={{ y: -2 }}
         transition={{ duration: 0.2 }}
       >
@@ -153,7 +153,7 @@ function PhaseCard({ phase, index }: { phase: Phase; index: number }) {
                           className={`p-4 rounded-lg border ${
                             option.recommended
                               ? "border-[var(--andromeda-accent-beige)]/50 bg-[var(--andromeda-accent-beige)]/5"
-                              : "border-white/10 light:border-black/10"
+                              : "border-white/10 light:border-ink/10"
                           }`}
                         >
                           <div className="flex items-center justify-between mb-3">

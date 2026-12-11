@@ -64,7 +64,7 @@ export function ProposalTimeline({ timeline, totalDuration = "4-8 weeks", note =
                   <motion.div
                     whileHover={{ scale: 1.02 }}
                     transition={{ duration: 0.2 }}
-                    className={`flex-1 ml-12 md:ml-0 p-6 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-black/10 ${
+                    className={`flex-1 ml-12 md:ml-0 p-6 rounded-lg bg-[var(--andromeda-primary)] border border-white/10 light:border-ink/10 ${
                       index % 2 === 0 ? "md:mr-8" : "md:ml-8"
                     }`}
                   >

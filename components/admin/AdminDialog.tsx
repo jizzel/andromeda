@@ -49,7 +49,7 @@ export function AdminDialog({ open, onClose, title, description, children, actio
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
-      className="m-auto w-[min(92vw,30rem)] p-0 rounded-xl border border-white/10 light:border-black/10 bg-[var(--andromeda-secondary)] text-[var(--andromeda-text-primary)] shadow-2xl backdrop:bg-black/60 backdrop:backdrop-blur-[2px]"
+      className="m-auto w-[min(92vw,30rem)] p-0 rounded-xl border border-white/10 light:border-ink/10 bg-[var(--andromeda-secondary)] text-[var(--andromeda-text-primary)] shadow-2xl backdrop:bg-black/60 backdrop:backdrop-blur-[2px]"
     >
       <div className="p-6">
         <div className="flex items-start justify-between gap-4 mb-2">
@@ -81,7 +81,7 @@ export const dialogButton = {
   primary:
     "inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold bg-[var(--andromeda-accent-beige)] text-[var(--andromeda-primary)] hover:bg-[var(--andromeda-accent-beige)]/90 disabled:opacity-40",
   secondary:
-    "px-4 py-2 rounded-lg text-sm border border-white/15 light:border-black/15 hover:border-[var(--andromeda-accent-beige)]/50",
+    "px-4 py-2 rounded-lg text-sm border border-white/15 light:border-ink/15 hover:border-[var(--andromeda-accent-beige)]/50",
   danger:
     "px-4 py-2 rounded-lg text-sm font-semibold bg-[var(--andromeda-error)]/15 text-[var(--andromeda-error)] hover:bg-[var(--andromeda-error)]/25",
 };
